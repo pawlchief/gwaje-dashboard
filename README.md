@@ -35,3 +35,9 @@ Langkah lengkap untuk commit, branch, merge, conflict, dan Pull Request ada di `
     npm run build
 
 Unggah isi folder `dist` ke website pribadi (karena `base: './'`, boleh di sub-folder), lalu tautkan dari website.
+
+## Identitas & Tautan
+
+- **Mahasiswa:** Erlita Amelia (1247050088)
+- **Mata Kuliah:** Pengembangan Aplikasi Web — Tugas Pertemuan 6
+- **Repository GitHub:** https://github.com/pawlchief/gwaje-dashboard
